@@ -1,5 +1,5 @@
 [book]
 authors = ["Mervell Bob"]
 language = "en"
-src = "src"
+src = "src/en"
 title = "Game Engine Documentation"
